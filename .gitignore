@@ -1,0 +1,30 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcuserdatad
+xcuserdata/
+*.moved-aside
+*.xcscmblueprint
+*.xccheckout
+
+# SwiftPM
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+
+# macOS
+*.swp
+*.lock
+
+# Editor
+.vscode/
+.idea/
