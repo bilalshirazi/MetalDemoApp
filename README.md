@@ -1,5 +1,7 @@
 # MetalDemoApp
 
+![Demo Screenshot](Image.png)
+
 Minimal Metal demo app (macOS) showing a lit cube, plasma, particles, and ray-march demos.
 
 Build & run (Terminal):
